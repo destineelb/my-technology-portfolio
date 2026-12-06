@@ -291,3 +291,45 @@ textarea:focus-visible {
 .coding-goals li button {
     margin-left: 12px;
 }
+
+/* GitHub Profile Section */
+
+.github-profile {
+    background-color: #fff0f5;
+    padding: 24px;
+    margin: 24px 0;
+    border: 2px solid #e8b4cb;
+    border-radius: 16px;
+    font-family: inherit;
+}
+
+#githubData {
+    background-color: white;
+    padding: 16px;
+    margin: 16px 0;
+    border-radius: 12px;
+}
+
+#githubData p {
+    margin: 8px 0;
+    color: #593047;
+}
+
+.github-profile a {
+    display: inline-block;
+    background-color: #a63c70;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-family: inherit;
+}
+
+.github-profile a:hover {
+    background-color: #783653;
+}
+
+.github-profile a:focus-visible {
+    outline: 3px solid #593047;
+    outline-offset: 4px;
+}

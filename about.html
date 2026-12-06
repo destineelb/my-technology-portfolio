@@ -169,6 +169,20 @@ form.addEventListener("submit", function(event) {
             "Your form passed validation! This is a demonstration form and does not send messages.";
     }
 });
+const contactFields = form.querySelectorAll("[required]");
+
+contactFields.forEach(function(field) {
+    field.addEventListener("input", function() {
+        const error = document.getElementById(field.id + "-error");
+
+        if (field.value.trim() && field.validity.valid) {
+            error.textContent = "";
+            field.removeAttribute("aria-invalid");
+        }
+
+        document.getElementById("form-status").textContent = "";
+    });
+});
 </script>
 
 </body>
