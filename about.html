@@ -77,6 +77,15 @@
                    aria-describedby="email-error">
             <span class="error-message" id="email-error"></span>
         </div>
+<div class="form-group">
+    <label for="subject">Subject *</label>
+
+    <input type="text" id="subject" name="subject"
+           required aria-describedby="subject-error">
+
+    <span class="error-message" id="subject-error"></span>
+</div>
+
 
         <fieldset>
             <legend>Reason for Contact</legend>
@@ -130,11 +139,12 @@ form.addEventListener("submit", function(event) {
 
     let firstInvalid = null;
 
-    const fields = [
-        document.getElementById("name"),
-        document.getElementById("email"),
-        document.getElementById("message")
-    ];
+   const fields = [
+    document.getElementById("name"),
+    document.getElementById("email"),
+    document.getElementById("subject"),
+    document.getElementById("message")
+];
 
     fields.forEach(function(field) {
         const error = document.getElementById(field.id + "-error");
