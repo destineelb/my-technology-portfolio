@@ -245,3 +245,49 @@ textarea:focus-visible {
 #form-status {
     font-weight: bold;
 }
+
+/* Interactive Coding Goals Section */
+
+.coding-goals {
+    background-color: #fff0f5;
+    padding: 24px;
+    margin: 24px 0;
+    border-radius: 16px;
+    border: 2px solid #e8b4cb;
+}
+
+.coding-goals input {
+    padding: 12px;
+    border: 1px solid #d8a3bd;
+    border-radius: 8px;
+    max-width: 100%;
+    box-sizing: border-box;
+    font: inherit;
+}
+
+.coding-goals button {
+    background-color: #f5c2d7;
+    color: #593047;
+    padding: 10px 16px;
+    border: 1px solid #d8a3bd;
+    border-radius: 8px;
+    cursor: pointer;
+    font: inherit;
+    margin: 4px;
+}
+
+.coding-goals button:hover {
+    background-color: #e8a4c2;
+}
+
+.coding-goals li {
+    background-color: white;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.coding-goals li button {
+    margin-left: 12px;
+}
